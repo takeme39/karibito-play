@@ -1,0 +1,4 @@
+#offline { white-space: pre-line; margin: 0; font-size: 15px; line-height: 1.6; min-height: 72px; color: #ffe9b0; }
+#cover.setup #coverText, #cover.setup #coverBody { display: none; }
+#cover.setup #offline { font-size: 18px; color: #fff; }
+#cover { padding-top: calc(24px + env(safe-area-inset-top)); padding-bottom: calc(24px + env(safe-area-inset-bottom)); }

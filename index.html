@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<title>かりびと（ためし版）</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<link rel="stylesheet" href="fonts/fonts.css">
+<link rel="stylesheet" href="style.css">
+<meta name="robots" content="noindex, nofollow">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="かりびと">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
+<link rel="apple-touch-icon" href="icons/180.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="offline.css">
+</head>
+<body>
+<main id="game">
+  <canvas id="view" aria-label="狩り場"></canvas>
+  <button id="goal" class="paper" hidden><b></b><span></span></button>
+  <div id="boss" hidden><span></span><i><b></b></i></div>
+  <div id="toast" role="status"></div>
+  <div id="rare" role="status" hidden></div>
+  <div id="hint" hidden></div>
+  <div id="deck" hidden>
+    <div id="buffs"></div>
+    <div id="stat" class="paper"><span id="lv"></span><div class="g"><span id="hpt"></span><i class="bar"><b id="hp"></b></i></div><div class="g"><span id="xpt"></span><i class="bar"><b id="xp"></b></i></div></div>
+    <div id="skills"></div>
+    <div id="shops" hidden><button data-go="forge"><img src="art/smith.png" alt=""><b>工房</b><small>作る・鍛える</small></button><button data-go="master"><img src="art/master.png" alt=""><b>師匠</b><small>技・転職</small></button></div>
+    <div id="nav"><button data-go="skill">技</button><button data-go="gear">装備</button><button data-go="map">地図</button><button data-go="book">図鑑</button><button data-go="town">町へ</button></div>
+  </div>
+  <section id="sheet" hidden></section>
+  <div id="cover"><h1>かりびと</h1><p id="coverText">読みこみ中…</p><div id="coverBody"></div><small>ためし版 2.1</small></div>
+</main>
+<script type="module" src="js/main.js"></script>
+<script type="module" src="offline.js"></script>
+</body>
+</html>

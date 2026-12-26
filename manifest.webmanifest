@@ -1,0 +1,2 @@
+{ "name": "かりびと", "short_name": "かりびと", "lang": "ja", "id": "./", "start_url": "./", "scope": "./", "display": "standalone", "orientation": "portrait", "background_color": "#1c2620", "theme_color": "#1c2620",
+  "icons": [{ "src": "icons/192.png", "sizes": "192x192", "type": "image/png" }, { "src": "icons/512.png", "sizes": "512x512", "type": "image/png" }] }
